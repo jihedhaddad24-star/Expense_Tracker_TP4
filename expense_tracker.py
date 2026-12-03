@@ -1,1 +1,1 @@
-print("\n===== SMART EXPENSE TRACKER =====")
+print("\n===== SMART PERSONAL EXPENSE TRACKER =====")
